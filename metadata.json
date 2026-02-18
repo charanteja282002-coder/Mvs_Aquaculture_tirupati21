@@ -1,0 +1,8 @@
+{
+  "name": "MVS Aqua - Premium Aquarium Store",
+  "description": "A production-ready e-commerce platform for aquarium enthusiasts with Firebase integration, real-time inventory, and AI-powered fish care assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
