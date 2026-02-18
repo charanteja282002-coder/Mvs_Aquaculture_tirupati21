@@ -7,10 +7,10 @@ import {
   Image as ImageIcon, Upload, Loader2, AlertCircle, CheckCircle2,
   RefreshCcw, PlusCircle, MinusCircle, Calculator, Building2, Landmark, History
 } from 'lucide-react';
-import { MOCK_PRODUCTS } from '../constants';
-import { Product } from '../types';
+import { MOCK_PRODUCTS } from '../constants.tsx';
+import { Product } from '../types.ts';
 import { jsPDF } from 'jspdf';
-import { subscribeToCollection, addDocument, uploadProductImage } from '../services/firebase';
+import { subscribeToCollection, addDocument, uploadProductImage } from '../services/firebase.ts';
 
 const Admin: React.FC = () => {
   const [isLoggedIn, setIsLoggedIn] = useState(false);

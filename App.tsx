@@ -1,16 +1,16 @@
 
 import React, { useState, useEffect } from 'react';
 import { HashRouter as Router, Routes, Route } from 'react-router-dom';
-import Navbar from './components/Navbar';
-import Home from './pages/Home';
-import Shop from './pages/Shop';
-import Cart from './pages/Cart';
-import Checkout from './pages/Checkout';
-import Admin from './pages/Admin';
-import About from './pages/About';
-import Contact from './pages/Contact';
-import ProductDetail from './pages/ProductDetail';
-import { Product, CartItem } from './types';
+import Navbar from './components/Navbar.tsx';
+import Home from './pages/Home.tsx';
+import Shop from './pages/Shop.tsx';
+import Cart from './pages/Cart.tsx';
+import Checkout from './pages/Checkout.tsx';
+import Admin from './pages/Admin.tsx';
+import About from './pages/About.tsx';
+import Contact from './pages/Contact.tsx';
+import ProductDetail from './pages/ProductDetail.tsx';
+import { Product, CartItem } from './types.ts';
 import { Instagram, Youtube, Heart } from 'lucide-react';
 
 const App: React.FC = () => {
